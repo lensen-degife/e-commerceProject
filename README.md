@@ -33,7 +33,7 @@ It works together with the frontend application:
 * Spring Boot 3
 * Spring Data JPA
 * Maven
-* MySQL / H2 Database
+* Microsoft SQL Server / H2 Database
 
 ---
 
